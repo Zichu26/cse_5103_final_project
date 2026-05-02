@@ -1,0 +1,272 @@
+[
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.3",
+    "policy": "flat",
+    "soundness_mean": 0.017777777777777778,
+    "soundness_ci95": 0.005047292392345341,
+    "completeness_mean": 0.06266666666666668,
+    "completeness_ci95": 0.012481101565819271
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.3",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.010666666666666665,
+    "soundness_ci95": 0.004190656273186814,
+    "completeness_mean": 0.8208888888888887,
+    "completeness_ci95": 0.09149214459972392
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.3",
+    "policy": "slap_d2",
+    "soundness_mean": 0.011111111111111108,
+    "soundness_ci95": 0.003964683600160637,
+    "completeness_mean": 0.8515555555555554,
+    "completeness_ci95": 0.0961001222748159
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.5",
+    "policy": "flat",
+    "soundness_mean": 0.048,
+    "soundness_ci95": 0.010984293163253443,
+    "completeness_mean": 0.47333333333333333,
+    "completeness_ci95": 0.04248461159316655
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.5",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.047111111111111104,
+    "soundness_ci95": 0.010780078563125618,
+    "completeness_mean": 0.9862222222222222,
+    "completeness_ci95": 0.01841147039145186
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.5",
+    "policy": "slap_d2",
+    "soundness_mean": 0.047111111111111104,
+    "soundness_ci95": 0.010780078563125618,
+    "completeness_mean": 0.983111111111111,
+    "completeness_ci95": 0.022699089664674616
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.7",
+    "policy": "flat",
+    "soundness_mean": 0.27599999999999997,
+    "soundness_ci95": 0.019033898804598697,
+    "completeness_mean": 0.8102222222222224,
+    "completeness_ci95": 0.023919892646028548
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.7",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.2724444444444444,
+    "soundness_ci95": 0.015188341207715056,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.7",
+    "policy": "slap_d2",
+    "soundness_mean": 0.27066666666666667,
+    "soundness_ci95": 0.015344560141168135,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "adult",
+    "masking": "mar",
+    "policy": "flat",
+    "soundness_mean": 0.1288888888888889,
+    "soundness_ci95": 0.014351633451145878,
+    "completeness_mean": 0.6817777777777777,
+    "completeness_ci95": 0.02861248143428249
+  },
+  {
+    "dataset": "adult",
+    "masking": "mar",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.12844444444444444,
+    "soundness_ci95": 0.014453245865527323,
+    "completeness_mean": 0.9755555555555555,
+    "completeness_ci95": 0.0327019069176307
+  },
+  {
+    "dataset": "adult",
+    "masking": "mar",
+    "policy": "slap_d2",
+    "soundness_mean": 0.128,
+    "soundness_ci95": 0.014268303125251932,
+    "completeness_mean": 0.9755555555555555,
+    "completeness_ci95": 0.0327019069176307
+  },
+  {
+    "dataset": "adult",
+    "masking": "mnar",
+    "policy": "flat",
+    "soundness_mean": 0.13111111111111112,
+    "soundness_ci95": 0.01742222222222222,
+    "completeness_mean": 0.6164444444444445,
+    "completeness_ci95": 0.036601478483259293
+  },
+  {
+    "dataset": "adult",
+    "masking": "mnar",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.12666666666666668,
+    "soundness_ci95": 0.01612984351603734,
+    "completeness_mean": 0.9404444444444444,
+    "completeness_ci95": 0.038137501973649554
+  },
+  {
+    "dataset": "adult",
+    "masking": "mnar",
+    "policy": "slap_d2",
+    "soundness_mean": 0.12533333333333335,
+    "soundness_ci95": 0.01624035759504127,
+    "completeness_mean": 0.9635555555555555,
+    "completeness_ci95": 0.0385488637164205
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.3",
+    "policy": "flat",
+    "soundness_mean": 0.019555555555555555,
+    "soundness_ci95": 0.005479796337568995,
+    "completeness_mean": 0.38444444444444437,
+    "completeness_ci95": 0.10737760117719107
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.3",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.019111111111111113,
+    "soundness_ci95": 0.005538826367640008,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.3",
+    "policy": "slap_d2",
+    "soundness_mean": 0.019111111111111113,
+    "soundness_ci95": 0.005538826367640008,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.5",
+    "policy": "flat",
+    "soundness_mean": 0.07066666666666667,
+    "soundness_ci95": 0.009265889655673175,
+    "completeness_mean": 0.9706666666666667,
+    "completeness_ci95": 0.039195851632349885
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.5",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.07066666666666667,
+    "soundness_ci95": 0.009265889655673175,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.5",
+    "policy": "slap_d2",
+    "soundness_mean": 0.07066666666666667,
+    "soundness_ci95": 0.009265889655673175,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.7",
+    "policy": "flat",
+    "soundness_mean": 0.228,
+    "soundness_ci95": 0.018177410482570166,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.7",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.228,
+    "soundness_ci95": 0.018177410482570166,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.7",
+    "policy": "slap_d2",
+    "soundness_mean": 0.228,
+    "soundness_ci95": 0.018177410482570166,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mar",
+    "policy": "flat",
+    "soundness_mean": 0.12044444444444442,
+    "soundness_ci95": 0.01689147114761956,
+    "completeness_mean": 0.9782222222222221,
+    "completeness_ci95": 0.02914737554625747
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mar",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.12044444444444442,
+    "soundness_ci95": 0.01689147114761956,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mar",
+    "policy": "slap_d2",
+    "soundness_mean": 0.12044444444444442,
+    "soundness_ci95": 0.01689147114761956,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mnar",
+    "policy": "flat",
+    "soundness_mean": 0.10666666666666667,
+    "soundness_ci95": 0.010121396478088714,
+    "completeness_mean": 0.9746666666666666,
+    "completeness_ci95": 0.03383905085789144
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mnar",
+    "policy": "posthoc_d2",
+    "soundness_mean": 0.10622222222222222,
+    "soundness_ci95": 0.010317637781135565,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mnar",
+    "policy": "slap_d2",
+    "soundness_mean": 0.10622222222222222,
+    "soundness_ci95": 0.010317637781135565,
+    "completeness_mean": 1.0,
+    "completeness_ci95": 0.0
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "exact": {
+    "all_sound": true,
+    "all_complete": true,
+    "details": [
+      {
+        "input": "PartialExample(0**)",
+        "output": "PartialExample(000)",
+        "world": "PartialExample(000)",
+        "sound": true,
+        "complete": true
+      },
+      {
+        "input": "PartialExample(*0*)",
+        "output": "PartialExample(000)",
+        "world": "PartialExample(000)",
+        "sound": true,
+        "complete": true
+      },
+      {
+        "input": "PartialExample(1**)",
+        "output": "PartialExample(111)",
+        "world": "PartialExample(111)",
+        "sound": true,
+        "complete": true
+      },
+      {
+        "input": "PartialExample(*1*)",
+        "output": "PartialExample(111)",
+        "world": "PartialExample(111)",
+        "sound": true,
+        "complete": true
+      }
+    ]
+  },
+  "learned": {
+    "flat": {
+      "soundness_mean": 0.5083333333333333,
+      "completeness_mean": 0.5083333333333333
+    },
+    "posthoc": {
+      "soundness_mean": 0.5083333333333333,
+      "completeness_mean": 1.0
+    },
+    "slap": {
+      "soundness_mean": 0.5083333333333333,
+      "completeness_mean": 1.0
+    }
+  }
+}

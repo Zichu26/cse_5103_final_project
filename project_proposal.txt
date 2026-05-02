@@ -1,0 +1,15 @@
+Team member: 
+
+Zichu Pan Yuechuan Zhao Xiaoxiao He
+
+Topic: When Does Chaining Help? An Empirical Study of Multi-Layered Policies for Learning from Partial Observations
+Theorem 8.4 establishes that chained policies - where learned hypotheses are applied sequentially to progressively fill in missing attribute values - can achieve soundness and completeness unattainable by any flat (single-layer) policy when learning from partial observations. However, this theoretical result is an existence proof based on a constructed adversarial scenario, leaving open the question of whether such benefits manifest in practice. We propose an empirical investigation to characterize when chaining helps, examining four research questions: 1. how often real-world missingness patterns exhibit the non-collapsibility property
+
+2. which hypothesis classes (monotone conjunctions, halfspaces, decision lists) benefit most from chaining
+
+3. how different masking processes (MCAR, MAR, MNAR) affect chaining benefits
+
+4. what the practical depth-efficiency tradeoffs are given the exponential sample complexity of Theorem 8.6.
+
+
+Our methodology centers on implementing Algorithm 13 (SLAP), which interleaves learning and prediction to avoid the soundness degradation that Theorem 8.5 shows can occur with post-hoc chaining. We will validate the theoretical predictions on synthetic data replicating the Theorem 8.4 construction, then extend to real-world datasets (not decided yet) with both induced and natural missingness patterns.

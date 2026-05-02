@@ -1,0 +1,98 @@
+[
+  {
+    "dataset": "adult",
+    "learner": "monotone_conjunction",
+    "flat_completeness_mean": 0.47333333333333333,
+    "flat_completeness_ci95": 0.04248461159316655,
+    "slap_completeness_mean": 0.983111111111111,
+    "slap_completeness_ci95": 0.022699089664674616,
+    "delta_completeness_mean": 0.5097777777777778,
+    "delta_completeness_ci95": 0.042730134276744804,
+    "flat_soundness_mean": 0.048,
+    "slap_soundness_mean": 0.047111111111111104
+  },
+  {
+    "dataset": "adult",
+    "learner": "monotone_disjunction",
+    "flat_completeness_mean": 0.4613333333333333,
+    "flat_completeness_ci95": 0.03647538632293573,
+    "slap_completeness_mean": 0.9826666666666667,
+    "slap_completeness_ci95": 0.023367406233342918,
+    "delta_completeness_mean": 0.5213333333333333,
+    "delta_completeness_ci95": 0.037028443921656475,
+    "flat_soundness_mean": 0.09466666666666668,
+    "slap_soundness_mean": 0.06355555555555555
+  },
+  {
+    "dataset": "adult",
+    "learner": "halfspace",
+    "flat_completeness_mean": 0.04177777777777778,
+    "flat_completeness_ci95": 0.009496994716328703,
+    "slap_completeness_mean": 0.17466666666666666,
+    "slap_completeness_ci95": 0.018836384020372993,
+    "delta_completeness_mean": 0.1328888888888889,
+    "delta_completeness_ci95": 0.015273749610377075,
+    "flat_soundness_mean": 0.8022222222222223,
+    "slap_soundness_mean": 0.596888888888889
+  },
+  {
+    "dataset": "adult",
+    "learner": "decision_list",
+    "flat_completeness_mean": 0.12488888888888891,
+    "flat_completeness_ci95": 0.013761665130371898,
+    "slap_completeness_mean": 0.4488888888888889,
+    "slap_completeness_ci95": 0.031589040137207765,
+    "delta_completeness_mean": 0.32399999999999995,
+    "delta_completeness_ci95": 0.027224337695579713,
+    "flat_soundness_mean": 0.42577777777777776,
+    "slap_soundness_mean": 0.24355555555555558
+  },
+  {
+    "dataset": "mushroom",
+    "learner": "monotone_conjunction",
+    "flat_completeness_mean": 0.9706666666666667,
+    "flat_completeness_ci95": 0.039195851632349885,
+    "slap_completeness_mean": 1.0,
+    "slap_completeness_ci95": 0.0,
+    "delta_completeness_mean": 0.029333333333333336,
+    "delta_completeness_ci95": 0.039195851632349885,
+    "flat_soundness_mean": 0.07066666666666667,
+    "slap_soundness_mean": 0.07066666666666667
+  },
+  {
+    "dataset": "mushroom",
+    "learner": "monotone_disjunction",
+    "flat_completeness_mean": 0.9706666666666667,
+    "flat_completeness_ci95": 0.039195851632349885,
+    "slap_completeness_mean": 1.0,
+    "slap_completeness_ci95": 0.0,
+    "delta_completeness_mean": 0.029333333333333336,
+    "delta_completeness_ci95": 0.039195851632349885,
+    "flat_soundness_mean": 0.07111111111111111,
+    "slap_soundness_mean": 0.07111111111111111
+  },
+  {
+    "dataset": "mushroom",
+    "learner": "halfspace",
+    "flat_completeness_mean": 0.020888888888888887,
+    "flat_completeness_ci95": 0.005683719873897575,
+    "slap_completeness_mean": 0.15066666666666667,
+    "slap_completeness_ci95": 0.013603206593653926,
+    "delta_completeness_mean": 0.1297777777777778,
+    "delta_completeness_ci95": 0.01597112456131648,
+    "flat_soundness_mean": 0.7817777777777778,
+    "slap_soundness_mean": 0.6506666666666666
+  },
+  {
+    "dataset": "mushroom",
+    "learner": "decision_list",
+    "flat_completeness_mean": 0.13155555555555556,
+    "flat_completeness_ci95": 0.023460005788680835,
+    "slap_completeness_mean": 0.5475555555555556,
+    "slap_completeness_ci95": 0.0452438995819626,
+    "delta_completeness_mean": 0.416,
+    "delta_completeness_ci95": 0.039915252445372015,
+    "flat_soundness_mean": 0.3697777777777778,
+    "slap_soundness_mean": 0.10622222222222225
+  }
+]

@@ -1,0 +1,1826 @@
+[
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.5",
+    "learner": "monotone_conj",
+    "dominance_rate": 1.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.06,
+        "flat_completeness": 0.3933333333333333,
+        "slap_soundness": 0.06,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.02,
+        "flat_completeness": 0.34,
+        "slap_soundness": 0.02,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.04,
+        "flat_completeness": 0.42,
+        "slap_soundness": 0.04,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.06666666666666667,
+        "flat_completeness": 0.52,
+        "slap_soundness": 0.06666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.05333333333333334,
+        "flat_completeness": 0.58,
+        "slap_soundness": 0.05333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.013333333333333334,
+        "flat_completeness": 0.42,
+        "slap_soundness": 0.013333333333333334,
+        "slap_completeness": 0.86,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.04,
+        "flat_completeness": 0.52,
+        "slap_soundness": 0.04,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.07333333333333333,
+        "flat_completeness": 0.5466666666666666,
+        "slap_soundness": 0.07333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.04666666666666667,
+        "flat_completeness": 0.6066666666666667,
+        "slap_soundness": 0.04666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.06666666666666667,
+        "flat_completeness": 0.3933333333333333,
+        "slap_soundness": 0.06666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.06,
+        "flat_completeness": 0.38,
+        "slap_soundness": 0.05333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.02666666666666667,
+        "flat_completeness": 0.49333333333333335,
+        "slap_soundness": 0.02666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.06,
+        "flat_completeness": 0.42,
+        "slap_soundness": 0.05333333333333334,
+        "slap_completeness": 0.8866666666666667,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.08,
+        "flat_completeness": 0.58,
+        "slap_soundness": 0.08,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.013333333333333334,
+        "flat_completeness": 0.4866666666666667,
+        "slap_soundness": 0.013333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": true
+      }
+    ]
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.5",
+    "learner": "halfspace",
+    "dominance_rate": 0.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.74,
+        "flat_completeness": 0.09333333333333334,
+        "slap_soundness": 0.54,
+        "slap_completeness": 0.26,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.76,
+        "flat_completeness": 0.02666666666666667,
+        "slap_soundness": 0.54,
+        "slap_completeness": 0.14666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.8,
+        "flat_completeness": 0.04,
+        "slap_soundness": 0.6266666666666667,
+        "slap_completeness": 0.15333333333333332,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.78,
+        "flat_completeness": 0.02,
+        "slap_soundness": 0.5733333333333334,
+        "slap_completeness": 0.14666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.84,
+        "flat_completeness": 0.04666666666666667,
+        "slap_soundness": 0.6066666666666667,
+        "slap_completeness": 0.18,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7666666666666667,
+        "flat_completeness": 0.02,
+        "slap_soundness": 0.6333333333333333,
+        "slap_completeness": 0.16,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.8333333333333334,
+        "flat_completeness": 0.04,
+        "slap_soundness": 0.6266666666666667,
+        "slap_completeness": 0.18,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.86,
+        "flat_completeness": 0.05333333333333334,
+        "slap_soundness": 0.6666666666666666,
+        "slap_completeness": 0.12666666666666668,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.8266666666666667,
+        "flat_completeness": 0.03333333333333333,
+        "slap_soundness": 0.6333333333333333,
+        "slap_completeness": 0.11333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.84,
+        "flat_completeness": 0.05333333333333334,
+        "slap_soundness": 0.68,
+        "slap_completeness": 0.16,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7733333333333333,
+        "flat_completeness": 0.04666666666666667,
+        "slap_soundness": 0.56,
+        "slap_completeness": 0.21333333333333335,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.84,
+        "flat_completeness": 0.03333333333333333,
+        "slap_soundness": 0.6266666666666667,
+        "slap_completeness": 0.19333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.8,
+        "flat_completeness": 0.03333333333333333,
+        "slap_soundness": 0.56,
+        "slap_completeness": 0.18,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.8066666666666666,
+        "flat_completeness": 0.06,
+        "slap_soundness": 0.5533333333333333,
+        "slap_completeness": 0.20666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7666666666666667,
+        "flat_completeness": 0.02666666666666667,
+        "slap_soundness": 0.5266666666666666,
+        "slap_completeness": 0.2,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.7",
+    "learner": "monotone_conj",
+    "dominance_rate": 0.8666666666666667,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.30666666666666664,
+        "flat_completeness": 0.8933333333333333,
+        "slap_soundness": 0.30666666666666664,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.26666666666666666,
+        "flat_completeness": 0.78,
+        "slap_soundness": 0.26666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.2866666666666667,
+        "flat_completeness": 0.8466666666666667,
+        "slap_soundness": 0.28,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.26666666666666666,
+        "flat_completeness": 0.76,
+        "slap_soundness": 0.26666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.25333333333333335,
+        "flat_completeness": 0.82,
+        "slap_soundness": 0.25333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.2733333333333333,
+        "flat_completeness": 0.8266666666666667,
+        "slap_soundness": 0.2733333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.29333333333333333,
+        "flat_completeness": 0.7866666666666666,
+        "slap_soundness": 0.29333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.2733333333333333,
+        "flat_completeness": 0.8266666666666667,
+        "slap_soundness": 0.2733333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.24666666666666667,
+        "flat_completeness": 0.8266666666666667,
+        "slap_soundness": 0.24666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.29333333333333333,
+        "flat_completeness": 0.84,
+        "slap_soundness": 0.29333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.2733333333333333,
+        "flat_completeness": 0.7466666666666667,
+        "slap_soundness": 0.2733333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.26,
+        "flat_completeness": 0.8,
+        "slap_soundness": 0.26,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.37333333333333335,
+        "flat_completeness": 0.72,
+        "slap_soundness": 0.32666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.28,
+        "flat_completeness": 0.8,
+        "slap_soundness": 0.25333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.19333333333333333,
+        "flat_completeness": 0.88,
+        "slap_soundness": 0.19333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      }
+    ]
+  },
+  {
+    "dataset": "adult",
+    "masking": "mcar_0.7",
+    "learner": "halfspace",
+    "dominance_rate": 0.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.6666666666666666,
+        "flat_completeness": 0.38666666666666666,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.6666666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7533333333333333,
+        "flat_completeness": 0.20666666666666667,
+        "slap_soundness": 0.54,
+        "slap_completeness": 0.52,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6733333333333333,
+        "flat_completeness": 0.3,
+        "slap_soundness": 0.47333333333333333,
+        "slap_completeness": 0.5666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5933333333333334,
+        "flat_completeness": 0.29333333333333333,
+        "slap_soundness": 0.47333333333333333,
+        "slap_completeness": 0.5666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6466666666666666,
+        "flat_completeness": 0.3333333333333333,
+        "slap_soundness": 0.48,
+        "slap_completeness": 0.6333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6466666666666666,
+        "flat_completeness": 0.23333333333333334,
+        "slap_soundness": 0.48,
+        "slap_completeness": 0.5733333333333334,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.66,
+        "flat_completeness": 0.32,
+        "slap_soundness": 0.4533333333333333,
+        "slap_completeness": 0.62,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6333333333333333,
+        "flat_completeness": 0.30666666666666664,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.68,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.62,
+        "flat_completeness": 0.26666666666666666,
+        "slap_soundness": 0.46,
+        "slap_completeness": 0.58,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7133333333333334,
+        "flat_completeness": 0.26,
+        "slap_soundness": 0.4866666666666667,
+        "slap_completeness": 0.5466666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6666666666666666,
+        "flat_completeness": 0.31333333333333335,
+        "slap_soundness": 0.49333333333333335,
+        "slap_completeness": 0.5666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6333333333333333,
+        "flat_completeness": 0.29333333333333333,
+        "slap_soundness": 0.4666666666666667,
+        "slap_completeness": 0.6466666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7333333333333333,
+        "flat_completeness": 0.31333333333333335,
+        "slap_soundness": 0.5133333333333333,
+        "slap_completeness": 0.64,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.64,
+        "flat_completeness": 0.26666666666666666,
+        "slap_soundness": 0.4666666666666667,
+        "slap_completeness": 0.5866666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.54,
+        "flat_completeness": 0.2733333333333333,
+        "slap_soundness": 0.38666666666666666,
+        "slap_completeness": 0.5933333333333334,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "adult",
+    "masking": "mar",
+    "learner": "monotone_conj",
+    "dominance_rate": 1.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.22,
+        "flat_completeness": 0.8733333333333333,
+        "slap_soundness": 0.22,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.19333333333333333,
+        "flat_completeness": 0.88,
+        "slap_soundness": 0.19333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.24666666666666667,
+        "flat_completeness": 0.84,
+        "slap_soundness": 0.24666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.25333333333333335,
+        "flat_completeness": 0.78,
+        "slap_soundness": 0.25333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.17333333333333334,
+        "flat_completeness": 0.74,
+        "slap_soundness": 0.16666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.24666666666666667,
+        "flat_completeness": 0.8466666666666667,
+        "slap_soundness": 0.24666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.25333333333333335,
+        "flat_completeness": 0.74,
+        "slap_soundness": 0.25333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.25333333333333335,
+        "flat_completeness": 0.82,
+        "slap_soundness": 0.25333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.2733333333333333,
+        "flat_completeness": 0.8133333333333334,
+        "slap_soundness": 0.2733333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.32,
+        "flat_completeness": 0.8266666666666667,
+        "slap_soundness": 0.32,
+        "slap_completeness": 0.92,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.22,
+        "flat_completeness": 0.84,
+        "slap_soundness": 0.22,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.22,
+        "flat_completeness": 0.78,
+        "slap_soundness": 0.22,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.2733333333333333,
+        "flat_completeness": 0.8266666666666667,
+        "slap_soundness": 0.2733333333333333,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.22,
+        "flat_completeness": 0.82,
+        "slap_soundness": 0.22,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 0.8466666666666667,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": true
+      }
+    ]
+  },
+  {
+    "dataset": "adult",
+    "masking": "mar",
+    "learner": "halfspace",
+    "dominance_rate": 0.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.6666666666666666,
+        "flat_completeness": 0.28,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.6466666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6733333333333333,
+        "flat_completeness": 0.26,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.5533333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7733333333333333,
+        "flat_completeness": 0.26,
+        "slap_soundness": 0.6,
+        "slap_completeness": 0.5333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.74,
+        "flat_completeness": 0.19333333333333333,
+        "slap_soundness": 0.5133333333333333,
+        "slap_completeness": 0.52,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7266666666666667,
+        "flat_completeness": 0.24666666666666667,
+        "slap_soundness": 0.49333333333333335,
+        "slap_completeness": 0.4866666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6733333333333333,
+        "flat_completeness": 0.2866666666666667,
+        "slap_soundness": 0.5,
+        "slap_completeness": 0.5133333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6533333333333333,
+        "flat_completeness": 0.24,
+        "slap_soundness": 0.5066666666666667,
+        "slap_completeness": 0.4533333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.62,
+        "flat_completeness": 0.28,
+        "slap_soundness": 0.44666666666666666,
+        "slap_completeness": 0.6,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.66,
+        "flat_completeness": 0.24666666666666667,
+        "slap_soundness": 0.42,
+        "slap_completeness": 0.5266666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6466666666666666,
+        "flat_completeness": 0.24666666666666667,
+        "slap_soundness": 0.49333333333333335,
+        "slap_completeness": 0.5333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7066666666666667,
+        "flat_completeness": 0.28,
+        "slap_soundness": 0.5333333333333333,
+        "slap_completeness": 0.5133333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7133333333333334,
+        "flat_completeness": 0.2733333333333333,
+        "slap_soundness": 0.54,
+        "slap_completeness": 0.5266666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.68,
+        "flat_completeness": 0.3,
+        "slap_soundness": 0.5133333333333333,
+        "slap_completeness": 0.5466666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.26,
+        "slap_soundness": 0.4066666666666667,
+        "slap_completeness": 0.5333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.58,
+        "flat_completeness": 0.28,
+        "slap_soundness": 0.41333333333333333,
+        "slap_completeness": 0.5666666666666667,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "adult",
+    "masking": "mnar",
+    "learner": "monotone_conj",
+    "dominance_rate": 0.7333333333333333,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.24666666666666667,
+        "flat_completeness": 0.8466666666666667,
+        "slap_soundness": 0.24666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 0.8133333333333334,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.17333333333333334,
+        "flat_completeness": 0.86,
+        "slap_soundness": 0.17333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.25333333333333335,
+        "flat_completeness": 0.82,
+        "slap_soundness": 0.25333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.25333333333333335,
+        "flat_completeness": 0.7533333333333333,
+        "slap_soundness": 0.24,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.18,
+        "flat_completeness": 0.8466666666666667,
+        "slap_soundness": 0.18,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.14666666666666667,
+        "flat_completeness": 0.8,
+        "slap_soundness": 0.14666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.24,
+        "flat_completeness": 0.8466666666666667,
+        "slap_soundness": 0.24,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.20666666666666667,
+        "flat_completeness": 0.7133333333333334,
+        "slap_soundness": 0.18666666666666668,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.21333333333333335,
+        "flat_completeness": 0.8466666666666667,
+        "slap_soundness": 0.21333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.17333333333333334,
+        "flat_completeness": 0.7133333333333334,
+        "slap_soundness": 0.16,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.26,
+        "flat_completeness": 0.8866666666666667,
+        "slap_soundness": 0.26,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.3466666666666667,
+        "flat_completeness": 0.66,
+        "slap_soundness": 0.31333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.16666666666666666,
+        "flat_completeness": 0.7933333333333333,
+        "slap_soundness": 0.16666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.23333333333333334,
+        "flat_completeness": 0.8533333333333334,
+        "slap_soundness": 0.23333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": true
+      }
+    ]
+  },
+  {
+    "dataset": "adult",
+    "masking": "mnar",
+    "learner": "halfspace",
+    "dominance_rate": 0.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.66,
+        "flat_completeness": 0.32666666666666666,
+        "slap_soundness": 0.46,
+        "slap_completeness": 0.6466666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6466666666666666,
+        "flat_completeness": 0.23333333333333334,
+        "slap_soundness": 0.4266666666666667,
+        "slap_completeness": 0.5933333333333334,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.58,
+        "flat_completeness": 0.31333333333333335,
+        "slap_soundness": 0.3933333333333333,
+        "slap_completeness": 0.5533333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.66,
+        "flat_completeness": 0.2866666666666667,
+        "slap_soundness": 0.46,
+        "slap_completeness": 0.56,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5733333333333334,
+        "flat_completeness": 0.24666666666666667,
+        "slap_soundness": 0.4533333333333333,
+        "slap_completeness": 0.6133333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6533333333333333,
+        "flat_completeness": 0.25333333333333335,
+        "slap_soundness": 0.4533333333333333,
+        "slap_completeness": 0.5333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6,
+        "flat_completeness": 0.23333333333333334,
+        "slap_soundness": 0.46,
+        "slap_completeness": 0.54,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.24,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.6066666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.24,
+        "slap_soundness": 0.3933333333333333,
+        "slap_completeness": 0.5,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.64,
+        "flat_completeness": 0.22,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.56,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.64,
+        "flat_completeness": 0.24,
+        "slap_soundness": 0.41333333333333333,
+        "slap_completeness": 0.5666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.64,
+        "flat_completeness": 0.29333333333333333,
+        "slap_soundness": 0.4266666666666667,
+        "slap_completeness": 0.6,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6666666666666666,
+        "flat_completeness": 0.28,
+        "slap_soundness": 0.46,
+        "slap_completeness": 0.5333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6266666666666667,
+        "flat_completeness": 0.24666666666666667,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.5466666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6933333333333334,
+        "flat_completeness": 0.26,
+        "slap_soundness": 0.42,
+        "slap_completeness": 0.5933333333333334,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.5",
+    "learner": "monotone_conj",
+    "dominance_rate": 0.13333333333333333,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.08,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.08,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.08,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.08,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.05333333333333334,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.05333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.05333333333333334,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.05333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.06,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.06,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.08,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.08,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.10666666666666667,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.10666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.06,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.06,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.05333333333333334,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.05333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.05333333333333334,
+        "flat_completeness": 0.7866666666666666,
+        "slap_soundness": 0.05333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.06666666666666667,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.06666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.1,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.1,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.05333333333333334,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.05333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.06666666666666667,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.06666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.09333333333333334,
+        "flat_completeness": 0.7733333333333333,
+        "slap_soundness": 0.09333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": true
+      }
+    ]
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.5",
+    "learner": "halfspace",
+    "dominance_rate": 0.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.7466666666666667,
+        "flat_completeness": 0.03333333333333333,
+        "slap_soundness": 0.6333333333333333,
+        "slap_completeness": 0.14666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.8533333333333334,
+        "flat_completeness": 0.006666666666666667,
+        "slap_soundness": 0.72,
+        "slap_completeness": 0.12,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7666666666666667,
+        "flat_completeness": 0.0,
+        "slap_soundness": 0.64,
+        "slap_completeness": 0.13333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.8333333333333334,
+        "flat_completeness": 0.04,
+        "slap_soundness": 0.7,
+        "slap_completeness": 0.08666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.82,
+        "flat_completeness": 0.013333333333333334,
+        "slap_soundness": 0.6666666666666666,
+        "slap_completeness": 0.17333333333333334,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.76,
+        "flat_completeness": 0.013333333333333334,
+        "slap_soundness": 0.6266666666666667,
+        "slap_completeness": 0.16,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.8333333333333334,
+        "flat_completeness": 0.03333333333333333,
+        "slap_soundness": 0.7333333333333333,
+        "slap_completeness": 0.14666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.72,
+        "flat_completeness": 0.02,
+        "slap_soundness": 0.6133333333333333,
+        "slap_completeness": 0.15333333333333332,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7666666666666667,
+        "flat_completeness": 0.02666666666666667,
+        "slap_soundness": 0.6066666666666667,
+        "slap_completeness": 0.16666666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7333333333333333,
+        "flat_completeness": 0.02666666666666667,
+        "slap_soundness": 0.62,
+        "slap_completeness": 0.15333333333333332,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.74,
+        "flat_completeness": 0.02,
+        "slap_soundness": 0.6066666666666667,
+        "slap_completeness": 0.18666666666666668,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.78,
+        "flat_completeness": 0.02,
+        "slap_soundness": 0.6733333333333333,
+        "slap_completeness": 0.14666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.7933333333333333,
+        "flat_completeness": 0.013333333333333334,
+        "slap_soundness": 0.6266666666666667,
+        "slap_completeness": 0.14,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.84,
+        "flat_completeness": 0.03333333333333333,
+        "slap_soundness": 0.6666666666666666,
+        "slap_completeness": 0.14666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.74,
+        "flat_completeness": 0.013333333333333334,
+        "slap_soundness": 0.6266666666666667,
+        "slap_completeness": 0.2,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.7",
+    "learner": "monotone_conj",
+    "dominance_rate": 0.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.23333333333333334,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.23333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.19333333333333333,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.19333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.26,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.26,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.16,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.16,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.23333333333333334,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.23333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.21333333333333335,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.21333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.28,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.28,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.22,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.22,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.19333333333333333,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.19333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.29333333333333333,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.29333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.25333333333333335,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.25333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.24666666666666667,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.24666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.24,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.24,
+        "slap_completeness": 1.0,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mcar_0.7",
+    "learner": "halfspace",
+    "dominance_rate": 0.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.5733333333333334,
+        "flat_completeness": 0.2866666666666667,
+        "slap_soundness": 0.4,
+        "slap_completeness": 0.58,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.21333333333333335,
+        "slap_soundness": 0.42,
+        "slap_completeness": 0.52,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5733333333333334,
+        "flat_completeness": 0.24,
+        "slap_soundness": 0.42,
+        "slap_completeness": 0.5333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.58,
+        "flat_completeness": 0.24666666666666667,
+        "slap_soundness": 0.35333333333333333,
+        "slap_completeness": 0.5,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.62,
+        "flat_completeness": 0.22,
+        "slap_soundness": 0.38666666666666666,
+        "slap_completeness": 0.49333333333333335,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5666666666666667,
+        "flat_completeness": 0.22,
+        "slap_soundness": 0.36666666666666664,
+        "slap_completeness": 0.4866666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6533333333333333,
+        "flat_completeness": 0.23333333333333334,
+        "slap_soundness": 0.5,
+        "slap_completeness": 0.4666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5666666666666667,
+        "flat_completeness": 0.2733333333333333,
+        "slap_soundness": 0.3933333333333333,
+        "slap_completeness": 0.5,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5666666666666667,
+        "flat_completeness": 0.2866666666666667,
+        "slap_soundness": 0.36666666666666664,
+        "slap_completeness": 0.49333333333333335,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5733333333333334,
+        "flat_completeness": 0.2,
+        "slap_soundness": 0.3933333333333333,
+        "slap_completeness": 0.47333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.66,
+        "flat_completeness": 0.23333333333333334,
+        "slap_soundness": 0.5066666666666667,
+        "slap_completeness": 0.4666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5866666666666667,
+        "flat_completeness": 0.24666666666666667,
+        "slap_soundness": 0.47333333333333333,
+        "slap_completeness": 0.52,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5533333333333333,
+        "flat_completeness": 0.25333333333333335,
+        "slap_soundness": 0.37333333333333335,
+        "slap_completeness": 0.5666666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6666666666666666,
+        "flat_completeness": 0.22,
+        "slap_soundness": 0.41333333333333333,
+        "slap_completeness": 0.5,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.23333333333333334,
+        "slap_soundness": 0.38666666666666666,
+        "slap_completeness": 0.5666666666666667,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mar",
+    "learner": "monotone_conj",
+    "dominance_rate": 0.06666666666666667,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.29333333333333333,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.29333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.22,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.22,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.17333333333333334,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.17333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.21333333333333335,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.21333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.22666666666666666,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.22666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.18,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.18,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.18666666666666668,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.18666666666666668,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.22666666666666666,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.22666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.18666666666666668,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.18666666666666668,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.24666666666666667,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.24666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.21333333333333335,
+        "flat_completeness": 0.9133333333333333,
+        "slap_soundness": 0.21333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.20666666666666667,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.20666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.26,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.26,
+        "slap_completeness": 1.0,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mar",
+    "learner": "halfspace",
+    "dominance_rate": 0.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.6,
+        "flat_completeness": 0.28,
+        "slap_soundness": 0.42,
+        "slap_completeness": 0.56,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6466666666666666,
+        "flat_completeness": 0.21333333333333335,
+        "slap_soundness": 0.49333333333333335,
+        "slap_completeness": 0.47333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6066666666666667,
+        "flat_completeness": 0.22,
+        "slap_soundness": 0.4,
+        "slap_completeness": 0.46,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5666666666666667,
+        "flat_completeness": 0.18666666666666668,
+        "slap_soundness": 0.4066666666666667,
+        "slap_completeness": 0.48,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6266666666666667,
+        "flat_completeness": 0.16,
+        "slap_soundness": 0.4533333333333333,
+        "slap_completeness": 0.4866666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5866666666666667,
+        "flat_completeness": 0.24666666666666667,
+        "slap_soundness": 0.43333333333333335,
+        "slap_completeness": 0.48,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6266666666666667,
+        "flat_completeness": 0.25333333333333335,
+        "slap_soundness": 0.5133333333333333,
+        "slap_completeness": 0.47333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6,
+        "flat_completeness": 0.22,
+        "slap_soundness": 0.36666666666666664,
+        "slap_completeness": 0.48,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6266666666666667,
+        "flat_completeness": 0.26666666666666666,
+        "slap_soundness": 0.48,
+        "slap_completeness": 0.52,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5933333333333334,
+        "flat_completeness": 0.24666666666666667,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.5,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.18,
+        "slap_soundness": 0.4066666666666667,
+        "slap_completeness": 0.47333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.20666666666666667,
+        "slap_soundness": 0.41333333333333333,
+        "slap_completeness": 0.47333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.56,
+        "flat_completeness": 0.26,
+        "slap_soundness": 0.36,
+        "slap_completeness": 0.5533333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.24,
+        "slap_soundness": 0.46,
+        "slap_completeness": 0.5,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6333333333333333,
+        "flat_completeness": 0.20666666666666667,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.5133333333333333,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mnar",
+    "learner": "monotone_conj",
+    "dominance_rate": 0.06666666666666667,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.16666666666666666,
+        "flat_completeness": 0.8533333333333334,
+        "slap_soundness": 0.16666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": true
+      },
+      {
+        "flat_soundness": 0.16666666666666666,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.16666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.13333333333333333,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.13333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.16666666666666666,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.16666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.16666666666666666,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.16666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.20666666666666667,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.20666666666666667,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.22666666666666666,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.22666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.23333333333333334,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.23333333333333334,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.21333333333333335,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.21333333333333335,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.2,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.2,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.19333333333333333,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.19333333333333333,
+        "slap_completeness": 1.0,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.16666666666666666,
+        "flat_completeness": 1.0,
+        "slap_soundness": 0.16666666666666666,
+        "slap_completeness": 1.0,
+        "dominates": false
+      }
+    ]
+  },
+  {
+    "dataset": "mushroom",
+    "masking": "mnar",
+    "learner": "halfspace",
+    "dominance_rate": 0.0,
+    "n_trials": 15,
+    "trials": [
+      {
+        "flat_soundness": 0.5333333333333333,
+        "flat_completeness": 0.26666666666666666,
+        "slap_soundness": 0.41333333333333333,
+        "slap_completeness": 0.5266666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.52,
+        "flat_completeness": 0.23333333333333334,
+        "slap_soundness": 0.37333333333333335,
+        "slap_completeness": 0.4866666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5866666666666667,
+        "flat_completeness": 0.20666666666666667,
+        "slap_soundness": 0.4266666666666667,
+        "slap_completeness": 0.43333333333333335,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.58,
+        "flat_completeness": 0.24,
+        "slap_soundness": 0.4,
+        "slap_completeness": 0.5266666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6333333333333333,
+        "flat_completeness": 0.21333333333333335,
+        "slap_soundness": 0.38666666666666666,
+        "slap_completeness": 0.5133333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5733333333333334,
+        "flat_completeness": 0.21333333333333335,
+        "slap_soundness": 0.38,
+        "slap_completeness": 0.4866666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.24,
+        "slap_soundness": 0.4266666666666667,
+        "slap_completeness": 0.5266666666666666,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5733333333333334,
+        "flat_completeness": 0.24,
+        "slap_soundness": 0.42,
+        "slap_completeness": 0.48,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5466666666666666,
+        "flat_completeness": 0.26666666666666666,
+        "slap_soundness": 0.38,
+        "slap_completeness": 0.5066666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.5533333333333333,
+        "flat_completeness": 0.22,
+        "slap_soundness": 0.31333333333333335,
+        "slap_completeness": 0.49333333333333335,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6266666666666667,
+        "flat_completeness": 0.22,
+        "slap_soundness": 0.44,
+        "slap_completeness": 0.49333333333333335,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.54,
+        "flat_completeness": 0.25333333333333335,
+        "slap_soundness": 0.4,
+        "slap_completeness": 0.4866666666666667,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6,
+        "flat_completeness": 0.22,
+        "slap_soundness": 0.44666666666666666,
+        "slap_completeness": 0.5333333333333333,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6266666666666667,
+        "flat_completeness": 0.17333333333333334,
+        "slap_soundness": 0.4666666666666667,
+        "slap_completeness": 0.43333333333333335,
+        "dominates": false
+      },
+      {
+        "flat_soundness": 0.6133333333333333,
+        "flat_completeness": 0.20666666666666667,
+        "slap_soundness": 0.4,
+        "slap_completeness": 0.49333333333333335,
+        "dominates": false
+      }
+    ]
+  }
+]
